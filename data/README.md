@@ -1,6 +1,6 @@
 # Competition data
 
-Download **soil-grain-size-from-photos.zip** from the [Kaggle Data page]([https://www.kaggle.com/competitions/soil-grain-size-from-photos/data](https://github.com/syahzman/MCTA-4364-MACHINE-VISION-/releases/download/v1.0-dataset/soil-grain-size-from-photos.zip)) after joining the competition, or use the original competition ZIP already supplied to the group. Extract it in this folder. A single extra folder level is fine. The baseline searches for the CSVs and photos recursively. Keep only one extracted copy here.
+Download **soil-grain-size-from-photos.zip** from [GitHub Releases](https://github.com/syahzman/MCTA-4364-MACHINE-VISION-/releases/download/v1.0-dataset/soil-grain-size-from-photos.zip) (or the [Kaggle Data page](https://www.kaggle.com/competitions/soil-grain-size-from-photos/data) after joining the competition). Extract it in this folder. A single extra folder level is fine. The baseline searches for the CSVs and photos recursively. Keep only one extracted copy here.
 
 | Required item in the supplied archive | Used for |
 |---|---|
