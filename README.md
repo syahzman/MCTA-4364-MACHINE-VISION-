@@ -4,10 +4,10 @@ MCTA 4364 Machine Vision · Semester 1, 2026/2027 · Track 1 (Kaggle)
 
 | Group | Full name | Matric number |
 |---|---|---|
-| Representative / Member A | [Representative name] | [Matric A] |
-| Member B | [Partner name] | [Matric B] |
+| Representative / Member A | [NUR SYAHZMAN AZIQ BIN MOHD SHAHMADI] | [2310037] |
+| Member B | [AHMAD SYAHMI WAJDI BIN AHMAD SHURKI] | [2310663] |
 
-Kaggle team: **[Kaggle team name]**
+Kaggle team: **[SYAHZMAN & SYAHMI]**
 
 ## Task and data
 
