@@ -1,13 +1,13 @@
-# Competition data
+# Competition Data
 
-Download **soil-grain-size-from-photos.zip** from [GitHub Releases](https://github.com/syahzman/MCTA-4364-MACHINE-VISION-/releases/download/v1.0-dataset/soil-grain-size-from-photos.zip) (or the [Kaggle Data page](https://www.kaggle.com/competitions/soil-grain-size-from-photos/data) after joining the competition). Extract it in this folder. A single extra folder level is fine. The baseline searches for the CSVs and photos recursively. Keep only one extracted copy here.
+The dataset (`soil-grain-size-from-photos.zip`) is hosted under [GitHub Releases](https://github.com/syahzman/MCTA-4364-MACHINE-VISION-/releases/download/v1.0-dataset/soil-grain-size-from-photos.zip) and originally sourced from the [Kaggle Competition Page](https://www.kaggle.com/competitions/soil-grain-size-from-photos/data). Place the extracted contents inside this `data/` directory before running the scripts (a single nested folder level is supported, as the baseline searches recursively).
 
-| Required item in the supplied archive | Used for |
+| File / Folder | Description |
 |---|---|
-| `Training_labels_updated.csv` | 24 soil IDs and 11 laboratory percentages per soil |
-| `ppm_updated.csv` | Camera names, native dimensions and pixels per millimetre |
-| `sample_submission.csv` | Exact test IDs, row order and column names |
-| `Training-All_Photos_updated/` | 127 labelled-soil JPEGs |
-| `Test_All_Photos/` | 35 JPEGs for the 10 test soils |
+| `Training_labels_updated.csv` | 24 soil IDs with 11 laboratory grain-size percentages per soil |
+| `ppm_updated.csv` | Camera models, native image resolutions, and pixels-per-millimetre (`ppm`) calibration |
+| `sample_submission.csv` | Submission template containing test IDs, row order, and target columns |
+| `Training-All_Photos_updated/` | 127 labelled soil training images (`.jpg`) |
+| `Test_All_Photos/` | 35 test images across 10 soil samples (`.jpg`) |
 
-Lukas Leibold and Enrico Soranzo, *Predicting Soil Grain Size Distributions from Images* (Kaggle, 2026), GRID/BOKU. The Data page lists [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The photos shown in the project figures are cropped and resized training photographs. The competition [rules](https://www.kaggle.com/competitions/soil-grain-size-from-photos/rules) apply to participation.
+**Source & License:** Lukas Leibold and Enrico Soranzo, *Predicting Soil Grain Size Distributions from Images* (Kaggle, 2026), GRID/BOKU — licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) (subject to the Kaggle competition [rules](https://www.kaggle.com/competitions/soil-grain-size-from-photos/rules)).
